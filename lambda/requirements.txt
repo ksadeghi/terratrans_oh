@@ -1,0 +1,8 @@
+
+# AWS SDK for Python - included in Lambda runtime for python3.12
+# boto3>=1.34.0
+# botocore>=1.34.0
+
+# No additional requirements needed as we're using only standard library
+# and boto3 which is included in the Lambda runtime
+
